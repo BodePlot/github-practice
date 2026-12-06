@@ -7,6 +7,7 @@ Mini app de tareas por línea de comandos, hecha para practicar Git y GitHub.
 ```
 python tareas.py agregar comprar pan
 python tareas.py listar
+python tareas.py completar 1
 ```
 
 ## Tests
