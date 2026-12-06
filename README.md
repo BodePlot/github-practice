@@ -15,3 +15,4 @@ python tareas.py completar 1
 ```
 python -m unittest
 ```
+#testeando nomás el stash
