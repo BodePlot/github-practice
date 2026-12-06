@@ -17,7 +17,7 @@ def guardar(tareas, archivo=ARCHIVO):
 
 
 def agregar(tareas, texto):
-    texto = texto.strip()
+
     if not texto:
         raise ValueError("La tarea no puede estar vacía")
     tareas.append({"texto": texto, "hecha": False})
