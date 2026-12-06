@@ -24,6 +24,13 @@ def agregar(tareas, texto):
     return tareas
 
 
+def completar(tareas, numero):
+    if not 1 <= numero <= len(tareas):
+        raise IndexError(f"No existe la tarea {numero}")
+    tareas[numero - 1]["hecha"] = True
+    return tareas
+
+
 def formatear(tareas):
     if not tareas:
         return "No hay tareas."
@@ -40,10 +47,14 @@ def main(argv):
         agregar(tareas, " ".join(argv[1:]))
         guardar(tareas)
         print("Tarea agregada.")
+    elif len(argv) == 2 and argv[0] == "completar" and argv[1].isdigit():
+        completar(tareas, int(argv[1]))
+        guardar(tareas)
+        print("Tarea completada.")
     elif argv == ["listar"] or not argv:
         print(formatear(tareas))
     else:
-        print("Uso: python tareas.py [listar | agregar <texto>]")
+        print("Uso: python tareas.py [listar | agregar <texto> | completar <numero>]")
 
 
 if __name__ == "__main__":
