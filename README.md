@@ -1,4 +1,4 @@
-# Tareas desde casa
+# Tareas desde github
 #boludedando
 Mini app de tareas por línea de comandos, hecha para practicar Git y GitHub.
 #pobre mini
